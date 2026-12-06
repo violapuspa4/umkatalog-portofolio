@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umkatalog — Portofolio Proyek UAS UI/UX (Design Thinking)</title>
+  <meta name="description" content="Portofolio studi kasus UI/UX Umkatalog dengan metode Design Thinking — TRPL Politeknik Negeri Madiun.">
+  
+  <!-- Favicon Logo Bunga Umkatalog di Tab Browser -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg transform='translate(50,50)'%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%23234F37' transform='rotate(0)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%23D97A3F' transform='rotate(51.4)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%233A8452' transform='rotate(102.8)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%23F4A62A' transform='rotate(154.3)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%23234F37' transform='rotate(205.7)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%23D97A3F' transform='rotate(257.1)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%233A8452' transform='rotate(308.6)'/%3E%3Ccircle r='14' fill='%23F8F5EE'/%3E%3Ccircle r='6' fill='%23234F37'/%3E%3C/g%3E%3C/svg%3E">
+
+  <!-- Kombinasi Font Baru: Fraunces (Editorial Hangat) + Plus Jakarta Sans (Modern Bersih) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#hero">Lompat ke Konten</a>
+
+  <header class="navbar">
+    <div class="nav-left">
+      <a class="brand-mark" href="#hero">
+        <!-- Logo SVG Bunga 7 Kelopak Umkatalog -->
+        <svg class="umkatalog-logo-nav" viewBox="0 0 100 100" width="28" height="28" aria-hidden="true">
+          <g transform="translate(50,50)">
+            <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#234F37" transform="rotate(0)"/>
+            <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#D97A3F" transform="rotate(51.4)"/>
+            <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#3A8452" transform="rotate(102.8)"/>
+            <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#F4A62A" transform="rotate(154.3)"/>
+            <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#234F37" transform="rotate(205.7)"/>
+            <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#D97A3F" transform="rotate(257.1)"/>
+            <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#3A8452" transform="rotate(308.6)"/>
+            <circle r="14" fill="#F8F5EE"/>
+            <circle r="6" fill="#234F37"/>
+          </g>
+        </svg>
+        <span class="brand-title-text">Umkatalog</span>
+      </a>
+      <nav aria-label="Navigasi fase Design Thinking">
+        <ul class="nav-list">
+          <li><a href="#profil">01. Profil</a></li>
+          <li><a href="#empathize">02. Empathize</a></li>
+          <li><a href="#define">03. Define</a></li>
+          <li><a href="#ideate">04. Ideate</a></li>
+          <li><a href="#prototype">05. Prototype</a></li>
+          <li><a href="#test">06. Test</a></li>
+          <li><a href="#refleksi">07. Refleksi</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      <button class="theme-btn" type="button" id="theme-toggle" aria-label="Ganti tema gelap atau terang">
+        <span id="theme-label">Mode Gelap</span>
+      </button>
+      <a class="nav-cta" href="#prototipe">Coba Prototipe</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION DENGAN LOGO BESAR UMKATALOG -->
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <div class="hero-logo-wrap">
+          <svg class="umkatalog-logo-hero" viewBox="0 0 100 100" width="76" height="76" aria-label="Logo Umkatalog">
+            <g transform="translate(50,50)">
+              <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#234F37" transform="rotate(0)"/>
+              <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#D97A3F" transform="rotate(51.4)"/>
+              <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#3A8452" transform="rotate(102.8)"/>
+              <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#F4A62A" transform="rotate(154.3)"/>
+              <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#234F37" transform="rotate(205.7)"/>
+              <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#D97A3F" transform="rotate(257.1)"/>
+              <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#3A8452" transform="rotate(308.6)"/>
+              <circle r="14" fill="#F8F5EE"/>
+              <circle r="6" fill="#234F37"/>
+            </g>
+          </svg>
+        </div>
+
+        <p class="hero-tag">Proyek UAS Perancangan UI/UX · TRPL Politeknik Negeri Madiun</p>
+        <h1 class="hero-wordmark">Umkatalog</h1>
+        <p class="hero-headline">Eksplorasi dan promosi <em>UMKM lokal</em> dalam satu katalog terpadu.</p>
+        <p class="hero-sub">
+          Studi kasus perancangan antarmuka platform katalog digital bagi pelaku UMKM (kuliner, minuman, kerajinan, jasa) dan pembeli menggunakan pendekatan <strong>Design Thinking</strong>.
+        </p>
+        <div class="btn-row">
+          <a class="btn-solid" href="#prototipe">Coba Prototipe Figma</a>
+          <a class="btn-outline" href="https://www.figma.com/proto/kakGqbkW3G0r4ywaJUZK4s/MMPL?node-id=174-125&t=kBC3IsO3zL7ZrPkE-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=174%3A125&show-proto-sidebar=1" target="_blank" rel="noopener noreferrer">Buka di Figma ↗</a>
+        </div>
+        <div class="hero-meta">
+          <span>Viola Puspa Kirana · 254311034</span>
+          <span>5 Fase Design Thinking</span>
+          <span>35 Layar (Pembeli &amp; Penjual)</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="rail">
+      <!-- 01. PROFIL PROYEK -->
+      <section id="profil">
+        <div class="section-bar">
+          <span class="section-bar-left"><span class="section-bar-num">01 /</span> Profil Proyek</span>
+          <span class="section-bar-right">Identitas · Target Pengguna · Tujuan</span>
+        </div>
+
+        <div class="block">
+          <div class="block-head">
+            <h2 class="block-title">Profil proyek &amp; <em>identitas.</em></h2>
+            <p class="block-lead">
+              Disusun sebagai tugas Proyek UAS mata kuliah Perancangan UI/UX, Program Studi Teknologi Rekayasa Perangkat Lunak, Jurusan Teknik, Politeknik Negeri Madiun.
+            </p>
+          </div>
+
+          <div class="profile-grid">
+            <div class="profile-cell">
+              <p class="profile-label">Nama Mahasiswa</p>
+              <p class="profile-value">Viola Puspa Kirana</p>
+            </div>
+            <div class="profile-cell">
+              <p class="profile-label">NIM / Program Studi</p>
+              <p class="profile-value">254311034 · TRPL (Semester 3)</p>
+            </div>
+            <div class="profile-cell">
+              <p class="profile-label">Dosen Pengampu</p>
+              <p class="profile-value">Rahmania Kumalasari, S.Kom., M.Kom.</p>
+            </div>
+            <div class="profile-cell">
+              <p class="profile-label">Judul Proyek</p>
+              <p class="profile-value">Umkatalog — Platform Katalog &amp; Promosi UMKM Lokal</p>
+            </div>
+          </div>
+
+          <div class="phase-grid">
+            <div class="phase-card">
+              <p class="phase-card-tag">Produk &amp; Pengguna Sasaran</p>
+              <h3>Dua Sisi Pengguna: Pembeli &amp; Pelaku UMKM</h3>
+              <p><strong>Produk:</strong> Aplikasi mobile katalog UMKM lokal yang terbagi ke dalam 4 kategori utama (<em>Makanan, Minuman, Kerajinan, dan Jasa</em>) lengkap dengan mode <strong>Pembeli</strong> (pencarian produk/usaha, jarak lokasi, jam buka, simpan favorit) dan mode <strong>Penjual</strong> (kelola profil usaha, tambah data produk, dan promo).</p>
+              <p><strong>Pengguna Sasaran:</strong> Masyarakat/mahasiswa yang mencari produk UMKM sekitar dengan informasi jelas, serta pelaku UMKM lokal yang kesulitan mempromosikan usahanya secara terstruktur.</p>
+            </div>
+            <div class="phase-card">
+              <p class="phase-card-tag">Masalah Awal &amp; Tujuan Perancangan</p>
+              <h3>Kenapa Umkatalog dirancang</h3>
+              <p><strong>Masalah Awal:</strong> Informasi produk UMKM di media sosial sering tersebar di banyak unggahan tanpa daftar harga, jam operasional, maupun lokasi yang jelas. Di sisi lain, pelaku UMKM terkendala biaya platform besar dan kurang waktu membuat konten promosi setiap hari.</p>
+              <p><strong>Tujuan:</strong> Menyediakan katalog digital yang rapi, menampilkan status buka/tutup, jarak lokasi, daftar harga transparan, serta dashboard kelola usaha yang sederhana bagi pelaku UMKM.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="draw-rule"></div>
+
+      <!-- 02. EMPATHIZE -->
+      <section id="empathize">
+        <div class="section-bar">
+          <span class="section-bar-left"><span class="section-bar-num">02 /</span> Empathize</span>
+          <span class="section-bar-right">Memahami Kebutuhan Pembeli &amp; Pelaku UMKM</span>
+        </div>
+
+        <div class="block">
+          <div class="block-head">
+            <h2 class="block-title">Memahami <em>pengguna.</em></h2>
+            <p class="block-lead">
+              Tahap ini menggali pengalaman nyata pembeli dan pelaku UMKM melalui wawancara serta observasi selama praktikum. Identitas responden disamarkan sesuai etika penelitian.
+            </p>
+          </div>
+
+          <div class="phase-grid">
+            <div class="phase-card">
+              <p class="phase-card-tag">Metode &amp; Partisipan (Disamarkan)</p>
+              <h3>Wawancara 5 Responden (Pelaku UMKM &amp; Konsumen)</h3>
+              <ul>
+                <li><strong>Metode:</strong> Wawancara terstruktur dan observasi kebiasaan promosi/pembelian UMKM lokal di sekitar Madiun.</li>
+                <li><strong>Partisipan (identitas disamarkan):</strong> <em>Responden 1</em> (Pelaku usaha kuliner), <em>Responden 2</em> (Pelaku UMKM rintisan), <em>Responden 3</em> (Mahasiswa/pembeli harian), <em>Responden 4</em> (Konsumen lokal), dan <em>Responden 5</em> (Pelanggan tetap UMKM).</li>
+                <li><strong>Fokus Penggalian:</strong> Cara pelaku UMKM mempromosikan produk, kendala biaya platform, serta informasi apa yang paling dicari pembeli sebelum mendatangi atau memesan dari UMKM.</li>
+              </ul>
+            </div>
+
+            <div class="phase-card">
+              <p class="phase-card-tag">Temuan Utama dari Lapangan</p>
+              <h3>Hambatan yang dialami pembeli dan penjual</h3>
+              <ul>
+                <li><strong>Informasi tidak terpusat:</strong> Pembeli sering datang saat warung sudah tutup karena perbedaan informasi jam buka antarplatform, serta kesulitan mengetahui harga menu di awal.</li>
+                <li><strong>Kendala promosi UMKM:</strong> Pelaku UMKM berjualan sendiri sehingga keteteran mengunggah konten rutin di Instagram/TikTok, serta merasa potongan biaya aplikasi pesan-antar terlalu tinggi.</li>
+                <li><strong>Kebutuhan kepercayaan:</strong> Pembeli membutuhkan ulasan pelanggan dan kepastian lokasi, sementara penjual membutuhkan etalase katalog yang mudah diperbarui.</li>
+              </ul>
+            </div>
+          </div>
+
+          <figure class="logo-specimen">
+            <button type="button" data-lightbox="assets/Observasi hasil wawancara_2.png" data-caption="Catatan Observasi Hasil Wawancara — Rangkuman jawaban 5 responden terkait pengalaman menggunakan dan mempromosikan UMKM lokal.">
+              <img src="assets/Observasi hasil wawancara_2.png" alt="Papan Observasi Hasil Wawancara Umkatalog">
+            </button>
+            <figcaption>2.1 Catatan Observasi Hasil Wawancara — 5 Profil Responden (Klik untuk perbesar)</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <div class="draw-rule"></div>
+
+      <!-- 03. DEFINE -->
+      <section id="define">
+        <div class="section-bar">
+          <span class="section-bar-left"><span class="section-bar-num">03 /</span> Define</span>
+          <span class="section-bar-right">Affinity Diagram · Persona · Journey Map · Competitor · HMW</span>
+        </div>
+
+        <div class="block">
+          <div class="block-head">
+            <h2 class="block-title">Merumuskan masalah <em>inti.</em></h2>
+            <p class="block-lead">
+              Seluruh catatan observasi dikelompokkan ke dalam 5 kategori Affinity Diagram, dipetakan ke User Persona dan User Journey Map, serta dibandingkan dengan platform eksisting.
+            </p>
+          </div>
+
+          <div class="artifact-grid">
+            <figure class="artifact-card" style="margin:0;">
+              <button class="artifact-btn" type="button" data-lightbox="assets/Affinity Diagram_2.png" data-caption="Affinity Diagram — 5 Kategori: (1) Informasi & Katalog Usaha, (2) Lokasi & Jam Operasional, (3) Promosi & Jangkauan, (4) Kepercayaan, Keamanan & Ulasan, serta (5) Operasional & Pemesanan.">
+                <img src="assets/Affinity Diagram_2.png" alt="Affinity Diagram 5 Kategori Umkatalog">
+              </button>
+              <figcaption class="artifact-caption"><strong>3.1 Affinity Diagram:</strong> Mengelompokkan temuan riset ke 5 klaster masalah utama pembeli dan pelaku UMKM.</figcaption>
+            </figure>
+
+            <figure class="artifact-card" style="margin:0;">
+              <button class="artifact-btn" type="button" data-lightbox="assets/User Persona_2.png" data-caption="User Persona — Representasi kebutuhan pelaku UMKM dan pembeli lokal (Goals, Challenges, Likes, Dislikes, Opportunity).">
+                <img src="assets/User Persona_2.png" alt="User Persona Umkatalog">
+              </button>
+              <figcaption class="artifact-caption"><strong>3.2 User Persona:</strong> Menjadi acuan utama dalam menyusun fitur dua peran (Pembeli dan Penjual) pada aplikasi.</figcaption>
+            </figure>
+
+            <figure class="artifact-card" style="margin:0;">
+              <button class="artifact-btn" type="button" data-lightbox="assets/User Journey Map_2.png" data-caption="User Journey Map — Pemetaan aktivitas, emosi, pain point, dan peluang solusi dari tahap Awareness hingga After Use.">
+                <img src="assets/User Journey Map_2.png" alt="User Journey Map Umkatalog">
+              </button>
+              <figcaption class="artifact-caption"><strong>3.3 User Journey Map:</strong> Mengidentifikasi titik frustrasi pengguna saat mencari informasi jam buka, harga, dan lokasi UMKM.</figcaption>
+            </figure>
+
+            <figure class="artifact-card" style="margin:0;">
+              <button class="artifact-btn" type="button" data-lightbox="assets/Competitive Analysis_2.png" data-caption="Competitive Analysis — Perbandingan Instagram dan TikTok sebagai media promosi UMKM saat ini.">
+                <img src="assets/Competitive Analysis_2.png" alt="Competitive Analysis Instagram dan TikTok">
+              </button>
+              <figcaption class="artifact-caption"><strong>3.4 Competitive Analysis:</strong> Instagram &amp; TikTok unggul di jangkauan visual, namun informasi harga, jam buka, dan lokasi tersebar tidak terstruktur.</figcaption>
+            </figure>
+          </div>
+
+          <figure class="logo-specimen" style="margin-bottom: 24px;">
+            <button type="button" data-lightbox="assets/Problem Statement_2.png" data-caption="Mapping Observation, Insight, dan Main Problem dari 5 responden untuk merumuskan Problem Statement.">
+              <img src="assets/Problem Statement_2.png" alt="Papan Observation, Insight, dan Main Problem">
+            </button>
+            <figcaption>3.5 Observation, Insight &amp; Main Problem — Sintesis Masalah Utama (Klik untuk perbesar)</figcaption>
+          </figure>
+
+          <div class="phase-grid">
+            <div class="phase-card">
+              <p class="phase-card-tag">Problem Statement</p>
+              <h3>Rumusan Masalah</h3>
+              <p><strong>Bagi Pembeli:</strong> Membutuhkan satu platform direktori UMKM lokal yang menampilkan katalog produk, harga transparan, foto menu, lokasi akurat, serta status jam operasional secara jelas sebelum berkunjung atau memesan.</p>
+              <p><strong>Bagi Pelaku UMKM:</strong> Membutuhkan sarana promosi dan etalase digital yang praktis, hemat biaya, dan mudah dikelola tanpa harus terus-menerus membuat konten video setiap hari.</p>
+            </div>
+
+            <div class="phase-card">
+              <p class="phase-card-tag">How Might We (HMW 1 – HMW 6)</p>
+              <h3>Pertanyaan pemicu solusi</h3>
+              <ul>
+                <li><strong>HMW 1 &amp; 2:</strong> Bagaimana cara menyajikan katalog produk UMKM (makanan, minuman, kerajinan, jasa) beserta harga dan foto yang rapi serta mudah dicari?</li>
+                <li><strong>HMW 3 &amp; 4:</strong> Bagaimana cara memastikan pembeli mengetahui status buka/tutup, jarak lokasi, dan promo usaha yang sedang berlangsung?</li>
+                <li><strong>HMW 5 &amp; 6:</strong> Bagaimana cara memudahkan pelaku UMKM mengelola profil usaha, memperbarui produk, dan membagikan tautan katalog usahanya secara mandiri?</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="draw-rule"></div>
+
+      <!-- 04. IDEATE -->
+      <section id="ideate">
+        <div class="section-bar">
+          <span class="section-bar-left"><span class="section-bar-num">04 /</span> Ideate</span>
+          <span class="section-bar-right">HMW Ideation · Prioritization Matrix · Solusi Terpilih</span>
+        </div>
+
+        <div class="block">
+          <div class="block-head">
+            <h2 class="block-title">Menghasilkan &amp; memilih <em>ide.</em></h2>
+            <p class="block-lead">
+              Dari 6 pertanyaan How Might We, dihasilkan berbagai gagasan fitur yang kemudian diseleksi menggunakan matriks <strong>Prioritization Idea (Impact vs Effort)</strong>.
+            </p>
+          </div>
+
+          <div class="artifact-grid">
+            <figure class="artifact-card" style="margin:0;">
+              <button class="artifact-btn" type="button" data-lightbox="assets/How Might We_2.png" data-caption="How Might We & Ideation (HMW 1 - HMW 6) — Eksplorasi gagasan solusi untuk setiap rumusan masalah.">
+                <img src="assets/How Might We_2.png" alt="Papan How Might We dan Ideation">
+              </button>
+              <figcaption class="artifact-caption"><strong>4.1 Brainstorming HMW 1–6:</strong> Mengeksplorasi ide fitur untuk pembeli maupun dashboard pelaku UMKM.</figcaption>
+            </figure>
+
+            <figure class="artifact-card" style="margin:0;">
+              <button class="artifact-btn" type="button" data-lightbox="assets/Prioritization Idea_2.png" data-caption="Prioritization Idea Matrix — Menempatkan ide ke kuadran High Impact & Low Effort sebagai prioritas utama MVP.">
+                <img src="assets/Prioritization Idea_2.png" alt="Matriks Prioritization Idea">
+              </button>
+              <figcaption class="artifact-caption"><strong>4.2 Prioritization Matrix (Impact vs Effort):</strong> Memilih fitur berdampak tinggi untuk langsung diwujudkan dalam prototipe.</figcaption>
+            </figure>
+          </div>
+
+          <div class="principles-grid">
+            <div class="principle-cell">
+              <div class="principle-num">Prioritas 01 · High Impact</div>
+              <h3>Katalog 4 Kategori &amp; Pencarian Cepat</h3>
+              <p>Halaman khusus untuk <strong>Makanan, Minuman, Kerajinan, dan Jasa</strong> disertai pencarian produk/usaha dan daftar <em>Pilihan di dekat Anda</em> lengkap dengan jarak (km) dan harga.</p>
+            </div>
+            <div class="principle-cell">
+              <div class="principle-num">Prioritas 02 · High Impact</div>
+              <h3>Detail Usaha Transparan &amp; Simpan Favorit</h3>
+              <p>Menampilkan badge status <strong>Buka/Tutup</strong>, badge <strong>Terverifikasi</strong>, kontak telepon/lokasi usaha, banner <em>Promo Minggu Ini</em>, serta fitur simpan produk/usaha ke halaman <strong>Favorit</strong>.</p>
+            </div>
+            <div class="principle-cell">
+              <div class="principle-num">Prioritas 03 · High Impact</div>
+              <h3>Mode Penjual &amp; Kelola Usaha Mandiri</h3>
+              <p>Alur pendaftaran terpisah antara <strong>Pembeli</strong> dan <strong>Penjual</strong>, dilengkapi dashboard <em>Beranda Penjual</em>, formulir <em>Kelola Usaha</em>, dan <em>Tambah Data Produk</em> yang praktis.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="draw-rule"></div>
+
+      <!-- 05. PROTOTYPE -->
+      <section id="prototype">
+        <div class="section-bar">
+          <span class="section-bar-left"><span class="section-bar-num">05 /</span> Prototype</span>
+          <span class="section-bar-right">Flowchart &amp; Wireflow · UI Kit · 35 Layar High-Fi · Figma Interaktif</span>
+        </div>
+
+        <div class="block">
+          <div class="block-head">
+            <h2 class="block-title">Dari alur hingga <em>prototipe Figma.</em></h2>
+            <p class="block-lead">
+              Seluruh solusi dirancang bertahap mulai dari Flowchart, Wireframe, Wireflow, UI Kit (palet warna, tipografi, komponen), hingga 35 layar High-Fidelity yang terhubung langsung di Figma.
+            </p>
+          </div>
+
+          <!-- Artefak Awal Prototype -->
+          <div class="artifact-grid">
+            <figure class="artifact-card" style="margin:0;">
+              <button class="artifact-btn" type="button" data-lightbox="assets/Wireframe,Wireflow,Flowchart.png" data-caption="Flowchart, Wireframe, dan Wireflow Umkatalog — Pemetaan alur pengguna Pembeli dan Penjual sebelum masuk ke tahap visual.">
+                <img src="assets/Wireframe,Wireflow,Flowchart.png" alt="Flowchart Wireframe dan Wireflow Umkatalog">
+              </button>
+              <figcaption class="artifact-caption">
+                <strong>5.1 Flowchart, Wireframe &amp; Wireflow:</strong> Memetakan struktur navigasi dan alur layar Pembeli serta Penjual. 
+                <a href="https://www.figma.com/design/3MpseLw0TQwKTqsczPQo3B/Flowchart--wireframe--wireflow?node-id=0-1" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600;">Lihat di Figma ↗</a>
+              </figcaption>
+            </figure>
+
+            <figure class="artifact-card" style="margin:0;">
+              <button class="artifact-btn" type="button" data-lightbox="assets/UI KIT_2.png" data-caption="UI Kit & Design System Umkatalog — Palet warna Primary Hijau (#2A6142), Neutral Krem (#F8F5EE), Secondary Terakota (#D97A3F), Accent Amber (#D98A0F), Tipografi Inter, Logo, dan Komponen.">
+                <img src="assets/UI KIT_2.png" alt="UI Kit Umkatalog">
+              </button>
+              <figcaption class="artifact-caption">
+                <strong>5.2 UI Kit &amp; Design System:</strong> Standarisasi palet warna, tipografi Inter, ikonografi, chip status, tombol, dan kartu produk. 
+                <a href="https://www.figma.com/design/XTY29jg6lSIOmlOQVBGKoY/Untitled?node-id=0-1" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600;">Lihat di Figma ↗</a>
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Galeri Lengkap 35 Layar High-Fidelity -->
+          <div class="block-head" style="margin-top: 24px;">
+            <h3 class="block-title" style="font-size: clamp(1.4rem, 2.5vw, 2rem);">Galeri lengkap 35 layar <em>High-Fidelity.</em></h3>
+            <p class="block-lead">
+              Seluruh antarmuka Umkatalog yang mencakup alur onboarding, registrasi dua peran, eksplorasi 4 kategori UMKM, fitur favorit, hingga manajemen usaha penjual (klik gambar untuk memperbesar).
+            </p>
+          </div>
+
+          <div class="hairline-grid" style="margin-bottom: 40px;">
+            <!-- KELOMPOK 1: ONBOARDING & AUTENTIKASI (6 LAYAR) -->
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 01</span><span class="cell-badge">Onboarding</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Introo.png" data-caption="01. Intro Awal — Layar pembuka aplikasi Umkatalog untuk memperkenalkan katalog UMKM lokal.">
+                <img src="assets/Introo.png" alt="Introo">
+              </button>
+              <h3 class="cell-title">01. Intro Aplikasi</h3>
+              <p class="cell-desc">Halaman pengenalan awal sebelum pengguna masuk atau memilih peran.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 02</span><span class="cell-badge">Onboarding</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Introo-1.png" data-caption="02. Intro Lanjutan — Sorotan fitur pencarian UMKM sekitar dan kemudahan promosi usaha.">
+                <img src="assets/Introo-1.png" alt="Introo 1">
+              </button>
+              <h3 class="cell-title">02. Intro Fitur Utama</h3>
+              <p class="cell-desc">Penjelasan singkat manfaat aplikasi bagi pembeli maupun pelaku usaha.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 03</span><span class="cell-badge">Auth</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Masuk.png" data-caption="03. Masuk Akun — Halaman login untuk mengakses akun Pembeli maupun Penjual.">
+                <img src="assets/Masuk.png" alt="Masuk">
+              </button>
+              <h3 class="cell-title">03. Masuk (Login)</h3>
+              <p class="cell-desc">Form autentikasi dengan tombol aksi hijau kontras sesuai UI Kit.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 04</span><span class="cell-badge">Registrasi</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Daftar-kosong.png" data-caption="04. Pilihan Pendaftaran — Layar awal registrasi sebelum memilih peran Pembeli atau Penjual.">
+                <img src="assets/Daftar-kosong.png" alt="Daftar Kosong">
+              </button>
+              <h3 class="cell-title">04. Pilih Peran Daftar</h3>
+              <p class="cell-desc">Pemisahan alur pendaftaran sejak awal agar form sesuai kebutuhan peran.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 05</span><span class="cell-badge">Registrasi</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Daftar-pembeli.png" data-caption="05. Daftar Pembeli — Form registrasi ringkas khusus pengguna yang ingin mencari produk UMKM.">
+                <img src="assets/Daftar-pembeli.png" alt="Daftar Pembeli">
+              </button>
+              <h3 class="cell-title">05. Daftar Pembeli</h3>
+              <p class="cell-desc">Isian identitas dasar untuk mempercepat pengguna mulai menjelajah katalog.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 06</span><span class="cell-badge">Registrasi</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Daftar-penjual.png" data-caption="06. Daftar Penjual — Form pendaftaran khusus pelaku UMKM untuk membuka etalase usaha.">
+                <img src="assets/Daftar-penjual.png" alt="Daftar Penjual">
+              </button>
+              <h3 class="cell-title">06. Daftar Penjual</h3>
+              <p class="cell-desc">Registrasi pelaku UMKM untuk menyiapkan profil dan katalog usahanya.</p>
+            </article>
+
+            <!-- KELOMPOK 2: EKSPLORASI PEMBELI & KATEGORI (17 LAYAR) -->
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 07</span><span class="cell-badge">Pembeli</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Beranda-pembeli.png" data-caption="07. Beranda Pembeli — Lokasi terkini, search bar, 4 kategori UMKM, promo minggu ini, dan rekomendasi terdekat.">
+                <img src="assets/Beranda-pembeli.png" alt="Beranda Pembeli">
+              </button>
+              <h3 class="cell-title">07. Beranda Pembeli</h3>
+              <p class="cell-desc">Pusat navigasi utama pembeli dengan katalog terstruktur dan jarak lokasi.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 08</span><span class="cell-badge">Eksplorasi</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Lihat-semua.png" data-caption="08. Lihat Semua Pilihan — Daftar lengkap seluruh produk dan UMKM terdekat dari lokasi pengguna.">
+                <img src="assets/Lihat-semua.png" alt="Lihat Semua">
+              </button>
+              <h3 class="cell-title">08. Lihat Semua UMKM</h3>
+              <p class="cell-desc">Menampilkan keseluruhan daftar rekomendasi usaha di sekitar pengguna.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 09</span><span class="cell-badge">Promo</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/promo-minggu-ini.png" data-caption="09. Promo Minggu Ini — Daftar penawaran khusus dan diskon dari pelaku UMKM lokal.">
+                <img src="assets/promo-minggu-ini.png" alt="Promo Minggu Ini">
+              </button>
+              <h3 class="cell-title">09. Promo Minggu Ini</h3>
+              <p class="cell-desc">Halaman khusus promo aktif agar pembeli mudah menemukan penawaran hemat.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 10</span><span class="cell-badge">Pencarian</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Cari-Produk.png" data-caption="10. Cari Produk & Usaha — State aktif pencarian dengan kata kunci dan saran cepat.">
+                <img src="assets/Cari-Produk.png" alt="Cari Produk">
+              </button>
+              <h3 class="cell-title">10. Pencarian Produk</h3>
+              <p class="cell-desc">Memudahkan pencarian langsung berdasarkan nama menu maupun nama usaha.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 11</span><span class="cell-badge">Pencarian</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Hasil Cari.png" data-caption="11. Hasil Pencarian — Daftar kartu produk yang relevan beserta harga dan jarak tempuh.">
+                <img src="assets/Hasil Cari.png" alt="Hasil Cari">
+              </button>
+              <h3 class="cell-title">11. Hasil Pencarian</h3>
+              <p class="cell-desc">Menampilkan kecocokan produk secara instan beserta informasi harga pasti.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 12</span><span class="cell-badge">Kategori</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Kategori makanan.png" data-caption="12. Kategori Makanan — Katalog khusus UMKM kuliner dan jajanan lokal.">
+                <img src="assets/Kategori makanan.png" alt="Kategori Makanan">
+              </button>
+              <h3 class="cell-title">12. Kategori Makanan</h3>
+              <p class="cell-desc">Filter khusus produk kuliner lokal lengkap dengan foto dan harga.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 13</span><span class="cell-badge">Kategori</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Kategori Minuman.png" data-caption="13. Kategori Minuman — Katalog khusus kedai kopi, es tradisional, dan minuman kekinian UMKM.">
+                <img src="assets/Kategori Minuman.png" alt="Kategori Minuman">
+              </button>
+              <h3 class="cell-title">13. Kategori Minuman</h3>
+              <p class="cell-desc">Daftar produk minuman dari berbagai kedai UMKM sekitar.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 14</span><span class="cell-badge">Kategori</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Kategori Kerajinan.png" data-caption="14. Kategori Kerajinan — Etalase produk kriya, souvenir, dan kerajinan tangan lokal.">
+                <img src="assets/Kategori Kerajinan.png" alt="Kategori Kerajinan">
+              </button>
+              <h3 class="cell-title">14. Kategori Kerajinan</h3>
+              <p class="cell-desc">Mendukung promosi UMKM non-kuliner seperti produk kerajinan tangan.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 15</span><span class="cell-badge">Kategori</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Kategori Jasa.png" data-caption="15. Kategori Jasa — Direktori layanan jasa lokal (jahit, servis, laundry, dll.).">
+                <img src="assets/Kategori Jasa.png" alt="Kategori Jasa">
+              </button>
+              <h3 class="cell-title">15. Kategori Jasa</h3>
+              <p class="cell-desc">Mempermudah warga menemukan penyedia layanan jasa UMKM terdekat.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 16</span><span class="cell-badge">Detail</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Detail usaha.png" data-caption="16. Detail Usaha — Informasi jam buka, status Buka/Tutup, badge Terverifikasi, dan katalog produk usaha.">
+                <img src="assets/Detail usaha.png" alt="Detail Usaha">
+              </button>
+              <h3 class="cell-title">16. Detail Usaha</h3>
+              <p class="cell-desc">Menjawab keluhan pembeli soal kepastian jam operasional dan lokasi toko.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 17</span><span class="cell-badge">Detail</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Detail produk.png" data-caption="17. Detail Produk — Foto besar, harga satuan, deskripsi lengkap, dan informasi penjual.">
+                <img src="assets/Detail produk.png" alt="Detail Produk">
+              </button>
+              <h3 class="cell-title">17. Detail Produk</h3>
+              <p class="cell-desc">Transparansi harga dan deskripsi menu sebelum pembeli menghubungi penjual.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 18</span><span class="cell-badge">Interaksi</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Detail produk-fave.png" data-caption="18. Detail Produk (Difavoritkan) — State tombol hati menyala setelah produk disimpan ke favorit.">
+                <img src="assets/Detail produk-fave.png" alt="Detail Produk Fave">
+              </button>
+              <h3 class="cell-title">18. Detail Produk Favorit</h3>
+              <p class="cell-desc">Umpan balik visual saat produk berhasil ditandai sebagai favorit.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 19</span><span class="cell-badge">Favorit</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Favorito.png" data-caption="19. Halaman Favorit — Daftar produk dan UMKM yang telah disimpan pembeli.">
+                <img src="assets/Favorito.png" alt="Favorito">
+              </button>
+              <h3 class="cell-title">19. Halaman Favorit</h3>
+              <p class="cell-desc">Akses cepat ke daftar produk dan warung langganan pengguna.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 20</span><span class="cell-badge">State Favorit</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/tambah-fave.png" data-caption="20. Tambah Favorit (State 1) — Aksi menandai kartu produk menjadi favorit dari daftar.">
+                <img src="assets/tambah-fave.png" alt="Tambah Fave">
+              </button>
+              <h3 class="cell-title">20. Tambah Favorit (1)</h3>
+              <p class="cell-desc">Interaksi cepat tombol hati langsung pada kartu daftar produk.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 21</span><span class="cell-badge">State Favorit</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/tambah-fave-1.png" data-caption="21. Tambah Favorit (State 2) — Konfirmasi produk masuk ke koleksi favorit.">
+                <img src="assets/tambah-fave-1.png" alt="Tambah Fave 1">
+              </button>
+              <h3 class="cell-title">21. Tambah Favorit (2)</h3>
+              <p class="cell-desc">Notifikasi visual bahwa item telah tersimpan di daftar favorit.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 22</span><span class="cell-badge">State Favorit</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/unfave.png" data-caption="22. Hapus Favorit (State 1) — Aksi membatalkan status favorit pada item tersimpan.">
+                <img src="assets/unfave.png" alt="Unfave">
+              </button>
+              <h3 class="cell-title">22. Hapus Favorit (1)</h3>
+              <p class="cell-desc">Pengguna dapat menghapus item dari favorit dengan satu ketukan.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 23</span><span class="cell-badge">State Favorit</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/unfave-1.png" data-caption="23. Hapus Favorit (State 2) — Tampilan daftar favorit setelah item dihapus.">
+                <img src="assets/unfave-1.png" alt="Unfave 1">
+              </button>
+              <h3 class="cell-title">23. Hapus Favorit (2)</h3>
+              <p class="cell-desc">Pembaruan daftar favorit secara langsung setelah penghapusan.</p>
+            </article>
+
+            <!-- KELOMPOK 3: PROFIL & DASHBOARD KELOLA USAHA PENJUAL (12 LAYAR) -->
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 24</span><span class="cell-badge">Profil</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Profil Pembeli.png" data-caption="24. Profil Pembeli — Informasi akun pembeli, pengaturan profil, dan opsi beralih ke mode penjual.">
+                <img src="assets/Profil Pembeli.png" alt="Profil Pembeli">
+              </button>
+              <h3 class="cell-title">24. Profil Pembeli</h3>
+              <p class="cell-desc">Halaman manajemen akun pribadi bagi pengguna mode pembeli.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 25</span><span class="cell-badge">Profil</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Edit Profil pembeli.png" data-caption="25. Edit Profil Pembeli — Form pembaruan nama, foto, dan kontak pembeli.">
+                <img src="assets/Edit Profil pembeli.png" alt="Edit Profil Pembeli">
+              </button>
+              <h3 class="cell-title">25. Edit Profil Pembeli</h3>
+              <p class="cell-desc">Memungkinkan pembeli memperbarui data diri dengan mudah.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 26</span><span class="cell-badge">Penjual</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Beranda Penjual.png" data-caption="26. Beranda Penjual — Dashboard utama pelaku UMKM untuk memantau produk dan status toko.">
+                <img src="assets/Beranda Penjual.png" alt="Beranda Penjual">
+              </button>
+              <h3 class="cell-title">26. Beranda Penjual</h3>
+              <p class="cell-desc">Ringkasan etalase usaha yang dirancang sederhana untuk pelaku UMKM.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 27</span><span class="cell-badge">Penjual</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Open.png" data-caption="27. Status Buka Toko — Pengaturan status operasional Buka/Tutup secara real-time oleh penjual.">
+                <img src="assets/Open.png" alt="Open">
+              </button>
+              <h3 class="cell-title">27. Pengaturan Buka/Tutup</h3>
+              <p class="cell-desc">Penjual dapat mengubah status buka/tutup toko kapan saja.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 28</span><span class="cell-badge">Kelola Usaha</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Kelola Usaha.png" data-caption="28. Kelola Usaha — Form pengisian deskripsi usaha, jam operasional, alamat, dan kontak.">
+                <img src="assets/Kelola Usaha.png" alt="Kelola Usaha">
+              </button>
+              <h3 class="cell-title">28. Kelola Usaha</h3>
+              <p class="cell-desc">Halaman pengaturan informasi lengkap identitas UMKM.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 29</span><span class="cell-badge">Kelola Usaha</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Kelola Usaha + notif simpan.png" data-caption="29. Kelola Usaha (Notifikasi Simpan) — Umpan balik konfirmasi setelah perubahan data usaha disimpan.">
+                <img src="assets/Kelola Usaha + notif simpan.png" alt="Kelola Usaha Notif Simpan">
+              </button>
+              <h3 class="cell-title">29. Notifikasi Simpan Usaha</h3>
+              <p class="cell-desc">Memberikan kepastian visual kepada penjual bahwa data telah tersimpan.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 30</span><span class="cell-badge">Katalog Penjual</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Tambah Data.png" data-caption="30. Tambah Data Produk — Form unggah foto produk, nama menu, kategori, dan harga.">
+                <img src="assets/Tambah Data.png" alt="Tambah Data">
+              </button>
+              <h3 class="cell-title">30. Tambah Data Produk</h3>
+              <p class="cell-desc">Alur penambahan produk baru ke etalase katalog secara mandiri.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 31</span><span class="cell-badge">Katalog Penjual</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Konten produk.png" data-caption="31. Konten Produk — Pratinjau dan pengelolaan daftar produk yang dimiliki penjual.">
+                <img src="assets/Konten produk.png" alt="Konten Produk">
+              </button>
+              <h3 class="cell-title">31. Daftar Konten Produk</h3>
+              <p class="cell-desc">Memudahkan penjual mengecek seluruh produk yang sudah diunggah.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 32</span><span class="cell-badge">Katalog Penjual</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Berhasil ditampilin.png" data-caption="32. Produk Berhasil Ditampilkan — Layar konfirmasi bahwa produk baru sudah tayang di katalog publik.">
+                <img src="assets/Berhasil ditampilin.png" alt="Berhasil Ditampilin">
+              </button>
+              <h3 class="cell-title">32. Konfirmasi Produk Tayang</h3>
+              <p class="cell-desc">Umpan balik positif setelah produk berhasil dipublikasikan ke pembeli.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 33</span><span class="cell-badge">Profil Penjual</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Profil Penjual.png" data-caption="33. Profil Penjual — Halaman akun pelaku usaha beserta pintasan pengelolaan toko.">
+                <img src="assets/Profil Penjual.png" alt="Profil Penjual">
+              </button>
+              <h3 class="cell-title">33. Profil Penjual</h3>
+              <p class="cell-desc">Pusat pengaturan akun dan informasi pemilik usaha UMKM.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 34</span><span class="cell-badge">Profil Penjual</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Edit Profil penjual.png" data-caption="34. Edit Profil Penjual — Form pembaruan identitas dan kontak pemilik usaha.">
+                <img src="assets/Edit Profil penjual.png" alt="Edit Profil Penjual">
+              </button>
+              <h3 class="cell-title">34. Edit Profil Penjual</h3>
+              <p class="cell-desc">Memungkinkan pembaruan nomor telepon/WhatsApp usaha dengan cepat.</p>
+            </article>
+
+            <article class="grid-cell">
+              <div class="cell-top"><span>Screen 35</span><span class="cell-badge">Komponen</span></div>
+              <button class="cell-shot" type="button" data-lightbox="assets/Frame.png" data-caption="35. Frame Komponen Tambahan — Elemen pendukung alur interaksi pada prototipe Umkatalog.">
+                <img src="assets/Frame.png" alt="Frame">
+              </button>
+              <h3 class="cell-title">35. Frame Pendukung Alur</h3>
+              <p class="cell-desc">Komponen transisi tambahan yang melengkapi keseluruhan 35 layar prototipe.</p>
+            </article>
+          </div>
+
+          <!-- DIRECT FIGMA PROTOTYPE EMBED -->
+          <div id="prototipe" style="scroll-margin-top: 104px;">
+            <div class="block-head">
+              <h3 class="block-title" style="font-size: clamp(1.5rem, 2.8vw, 2.2rem);">Prototipe interaktif <em>Figma.</em></h3>
+              <p class="block-lead">
+                Jalankan prototipe Umkatalog langsung di bawah ini (mendukung navigasi Pembeli dan Penjual) atau buka di tab baru Figma untuk tampilan layar penuh.
+              </p>
+            </div>
+
+            <div class="figma-embed-box" style="padding: 20px;">
+              <div class="figma-frame-wrap" style="position: relative; width: 100%; height: 680px; border-radius: 12px; overflow: hidden; background: var(--bg);">
+                <iframe 
+                  style="width: 100%; height: 100%; border: none;"
+                  src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FkakGqbkW3G0r4ywaJUZK4s%2FMMPL%3Fnode-id%3D174-125%26scaling%3Dscale-down%26content-scaling%3Dfixed%26page-id%3D0%253A1%26starting-point-node-id%3D174%253A125%26show-proto-sidebar%3D0" 
+                  allowfullscreen>
+                </iframe>
+              </div>
+
+              <div style="display: flex; justify-content: center; gap: 14px; margin-top: 20px; flex-wrap: wrap;">
+                <a class="btn-solid" href="https://www.figma.com/proto/kakGqbkW3G0r4ywaJUZK4s/MMPL?node-id=174-125&t=kBC3IsO3zL7ZrPkE-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=174%3A125&show-proto-sidebar=1" target="_blank" rel="noopener noreferrer">
+                  Buka Prototipe di Figma (Full Screen) ↗
+                </a>
+                <a class="btn-outline" href="https://www.figma.com/design/kakGqbkW3G0r4ywaJUZK4s/MMPL?node-id=0-1" target="_blank" rel="noopener noreferrer">
+                  Lihat Workspace Desain (35 Layar) ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="draw-rule"></div>
+
+      <!-- 06. TEST & ITERASI -->
+      <section id="test">
+        <div class="section-bar">
+          <span class="section-bar-left"><span class="section-bar-num">06 /</span> Test &amp; Iterasi</span>
+          <span class="section-bar-right">Usability Testing · Evaluasi Alur · Before → After</span>
+        </div>
+
+        <div class="block">
+          <div class="block-head">
+            <h2 class="block-title">Pengujian &amp; <em>revisi</em> desain.</h2>
+            <p class="block-lead">
+              Prototipe diuji pada alur utama Pembeli (mencari produk, mengecek detail usaha, menyimpan favorit) dan alur Penjual (mendaftar usaha, menambah produk).
+            </p>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-cell">
+              <div class="metric-val">35</div>
+              <div class="metric-lbl">Total Layar High-Fidelity</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">2</div>
+              <div class="metric-lbl">Peran Pengguna (Pembeli &amp; Penjual)</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">4</div>
+              <div class="metric-lbl">Kategori UMKM Terstruktur</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">100%</div>
+              <div class="metric-lbl">Alur Utama Terhubung di Figma</div>
+            </div>
+          </div>
+
+          <div class="revision-table-wrap">
+            <table class="revision-table">
+              <thead>
+                <tr>
+                  <th>Aspek / Temuan Pengujian</th>
+                  <th>Sebelum Revisi</th>
+                  <th>Sesudah Revisi</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Pemisahan Alur Pendaftaran Pembeli &amp; Penjual</strong></td>
+                  <td>Form pendaftaran awal belum membedakan kebutuhan data pembeli biasa dan pelaku usaha.</td>
+                  <td>Dibuat layar registrasi terpisah (<code>Daftar-pembeli</code> &amp; <code>Daftar-penjual</code>) dengan isian yang relevan.</td>
+                  <td><span class="status-pill">Sudah Direvisi</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Kejelasan Status Buka/Tutup &amp; Verifikasi Usaha</strong></td>
+                  <td>Pengguna ragu apakah toko sedang beroperasi saat melihat kartu produk di beranda.</td>
+                  <td>Ditambahkan komponen chip/badge <code>Buka</code>, <code>Tutup</code>, dan <code>Terverifikasi</code> pada UI Kit dan halaman Detail Usaha.</td>
+                  <td><span class="status-pill">Sudah Direvisi</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Umpan Balik Aksi Simpan &amp; Favorit</strong></td>
+                  <td>Saat penjual menyimpan perubahan usaha atau pembeli menekan ikon hati, belum ada konfirmasi visual jelas.</td>
+                  <td>Ditambahkan layar/notifikasi konfirmasi (<code>Kelola Usaha + notif simpan</code> &amp; state <code>tambah-fave</code>).</td>
+                  <td><span class="status-pill">Sudah Direvisi</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Integrasi Foto Produk &amp; Pengujian SUS Lanjutan</strong></td>
+                  <td>Sebagian kartu pada wireframe/impor awal masih memakai placeholder ikon gambar.</td>
+                  <td>Melengkapi seluruh foto produk nyata dan melaksanakan perhitungan skor <em>System Usability Scale (SUS)</em> dengan 5 responden.</td>
+                  <td><span class="status-pill status-pill--pending">Usulan Lanjutan</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <div class="draw-rule"></div>
+
+      <!-- 07. REFLEKSI & HASIL AKHIR -->
+      <section id="refleksi">
+        <div class="section-bar">
+          <span class="section-bar-left"><span class="section-bar-num">07 /</span> Refleksi &amp; Hasil Akhir</span>
+          <span class="section-bar-right">Ringkasan · Pembelajaran · Pengembangan Lanjutan</span>
+        </div>
+
+        <div class="block">
+          <div class="block-head">
+            <h2 class="block-title">Refleksi &amp; hasil <em>akhir.</em></h2>
+            <p class="block-lead">
+              Rangkuman capaian perancangan Umkatalog dan pembelajaran utama selama menerapkan metode Design Thinking.
+            </p>
+          </div>
+
+          <div class="principles-grid">
+            <div class="principle-cell">
+              <div class="principle-num">01 / Ringkasan Hasil</div>
+              <h3>Katalog Digital Dua Sisi yang Terintegrasi</h3>
+              <p>Umkatalog menghasilkan 35 layar High-Fidelity yang menjembatani kebutuhan pembeli (informasi harga, lokasi, jam buka) dan pelaku UMKM (kelola katalog mandiri) dalam satu sistem desain yang konsisten.</p>
+            </div>
+            <div class="principle-cell">
+              <div class="principle-num">02 / Contoh Perubahan Desain</div>
+              <h3>Penambahan Badge Status &amp; Validasi Simpan</h3>
+              <p>Berdasarkan temuan riset bahwa pembeli sering datang saat warung tutup, desain diperbarui dengan menambahkan badge <strong>Buka/Tutup</strong> yang kontras serta notifikasi simpan pada halaman Kelola Usaha.</p>
+            </div>
+            <div class="principle-cell">
+              <div class="principle-num">03 / Pengembangan Lanjutan</div>
+              <h3>Fitur Ulasan Pembeli &amp; Integrasi Peta Langsung</h3>
+              <p>Ke depan, rancangan dapat dikembangkan dengan menambahkan sistem rating/ulasan terverifikasi dan integrasi navigasi rute langsung ke titik lokasi UMKM.</p>
+            </div>
+          </div>
+
+          <div class="contact-grid" style="margin-top: 32px;">
+            <div class="contact-cell">
+              <h2>Tautan Lengkap Proyek Umkatalog</h2>
+              <p>Seluruh file riset, wireflow, UI Kit, dan prototipe interaktif tersedia dan dapat diakses publik tanpa login untuk penilaian Proyek UAS.</p>
+            </div>
+            <div class="contact-cell contact-actions">
+              <a class="btn-solid" href="https://www.figma.com/proto/kakGqbkW3G0r4ywaJUZK4s/MMPL?node-id=174-125&t=kBC3IsO3zL7ZrPkE-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=174%3A125&show-proto-sidebar=1" target="_blank" rel="noopener noreferrer">
+                Prototipe Interaktif ↗
+              </a>
+              <a class="btn-outline" href="https://www.figma.com/design/Qbyzyl7TkqaFQmP6zVwwXj/UI-UX-Project?node-id=221-361" target="_blank" rel="noopener noreferrer">
+                File Riset Design Thinking ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>© 2026 Umkatalog · Viola Puspa Kirana (254311034) — TRPL Politeknik Negeri Madiun</span>
+        <span>Proyek UAS Perancangan UI/UX</span>
+      </footer>
+    </div>
+  </main>
+
+  <!-- LIGHTBOX MODAL UNTUK ZOOM GAMBAR ARTEFAK -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Pratinjau gambar">
+    <div class="lightbox-inner">
+      <div class="lightbox-stage" id="lightbox-stage">
+        <img class="lightbox-img" id="lightbox-img" src="" alt="">
+      </div>
+      <div class="lightbox-bar">
+        <span id="lightbox-caption"></span>
+        <div class="lightbox-btns">
+          <button class="lightbox-btn" type="button" id="lightbox-zoom-out">−</button>
+          <span class="lightbox-zoom-readout" id="lightbox-zoom-pct">100%</span>
+          <button class="lightbox-btn" type="button" id="lightbox-zoom-in">+</button>
+          <button class="lightbox-btn" type="button" id="lightbox-reset">Reset</button>
+          <button class="lightbox-btn" type="button" id="lightbox-close">Tutup (ESC)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
