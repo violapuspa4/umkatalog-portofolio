@@ -19,9 +19,8 @@
   <a class="skip-link" href="#hero">Lompat ke Konten</a>
 
   <header class="navbar">
-    <div class="nav-left">
+    <div class="nav-inner">
       <a class="brand-mark" href="#hero">
-        <!-- Logo SVG Bunga 7 Kelopak Umkatalog -->
         <svg class="umkatalog-logo-nav" viewBox="0 0 100 100" width="28" height="28" aria-hidden="true">
           <g transform="translate(50,50)">
             <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#234F37" transform="rotate(0)"/>
@@ -37,61 +36,93 @@
         </svg>
         <span class="brand-title-text">Umkatalog</span>
       </a>
+
       <nav aria-label="Navigasi fase Design Thinking">
         <ul class="nav-list">
-          <li><a href="#profil">01. Profil</a></li>
-          <li><a href="#empathize">02. Empathize</a></li>
-          <li><a href="#define">03. Define</a></li>
-          <li><a href="#ideate">04. Ideate</a></li>
-          <li><a href="#prototype">05. Prototype</a></li>
-          <li><a href="#test">06. Test</a></li>
-          <li><a href="#refleksi">07. Refleksi</a></li>
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#empathize">Empathize</a></li>
+          <li><a href="#define">Define</a></li>
+          <li><a href="#ideate">Ideate</a></li>
+          <li><a href="#prototype">Prototype</a></li>
+          <li><a href="#test">Test</a></li>
+          <li><a href="#refleksi">Refleksi</a></li>
         </ul>
       </nav>
-    </div>
 
-    <div class="nav-right">
-      <button class="theme-btn" type="button" id="theme-toggle" aria-label="Ganti tema gelap atau terang">
-        <span id="theme-label">Mode Gelap</span>
-      </button>
-      <a class="nav-cta" href="#prototipe">Coba Prototipe</a>
+      <div class="nav-right">
+        <button class="theme-btn" type="button" id="theme-toggle" aria-label="Ganti tema gelap atau terang">
+          <span id="theme-label">Mode Gelap</span>
+        </button>
+        <a class="nav-cta" href="#prototipe">Coba Prototipe</a>
+      </div>
     </div>
   </header>
 
   <main>
-    <!-- HERO SECTION DENGAN LOGO BESAR UMKATALOG -->
-    <section id="hero" class="hero">
-      <div class="hero-content">
-        <div class="hero-logo-wrap">
-          <svg class="umkatalog-logo-hero" viewBox="0 0 100 100" width="76" height="76" aria-label="Logo Umkatalog">
-            <g transform="translate(50,50)">
-              <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#234F37" transform="rotate(0)"/>
-              <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#D97A3F" transform="rotate(51.4)"/>
-              <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#3A8452" transform="rotate(102.8)"/>
-              <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#F4A62A" transform="rotate(154.3)"/>
-              <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#234F37" transform="rotate(205.7)"/>
-              <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#D97A3F" transform="rotate(257.1)"/>
-              <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#3A8452" transform="rotate(308.6)"/>
-              <circle r="14" fill="#F8F5EE"/>
-              <circle r="6" fill="#234F37"/>
-            </g>
-          </svg>
+    <!-- HERO SPLIT 2 KOLOM (BERBEDA TOTAL DARI TEMPLATE RATA TENGAH) -->
+    <section id="hero" class="hero hero-split-wrap">
+      <div class="hero-split">
+        <!-- Kolom Kiri: Identitas & Narasi -->
+        <div class="hero-left">
+          <div class="hero-brand-pill">
+            <svg class="umkatalog-logo-hero" viewBox="0 0 100 100" width="24" height="24" aria-hidden="true">
+              <g transform="translate(50,50)">
+                <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#234F37" transform="rotate(0)"/>
+                <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#D97A3F" transform="rotate(51.4)"/>
+                <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#3A8452" transform="rotate(102.8)"/>
+                <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#F4A62A" transform="rotate(154.3)"/>
+                <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#234F37" transform="rotate(205.7)"/>
+                <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#D97A3F" transform="rotate(257.1)"/>
+                <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#3A8452" transform="rotate(308.6)"/>
+                <circle r="14" fill="#F8F5EE"/>
+                <circle r="6" fill="#234F37"/>
+              </g>
+            </svg>
+            <span>Proyek UAS Perancangan UI/UX · TRPL PNM</span>
+          </div>
+
+          <h1 class="hero-wordmark">Umkatalog</h1>
+          <p class="hero-headline">Eksplorasi dan promosi <em>UMKM lokal</em> dalam satu katalog terpadu.</p>
+          <p class="hero-sub">
+            Studi kasus perancangan antarmuka platform katalog digital bagi pelaku UMKM (kuliner, minuman, kerajinan, jasa) dan pembeli menggunakan pendekatan <strong>Design Thinking</strong>.
+          </p>
+
+          <div class="btn-row" style="justify-content: flex-start;">
+            <a class="btn-solid" href="#prototipe">Coba Prototipe Figma</a>
+            <a class="btn-outline" href="#profil">Baca Studi Kasus ↓</a>
+          </div>
+
+          <div class="hero-stats-row">
+            <div class="hero-stat-item">
+              <strong>5 Fase</strong>
+              <span>Design Thinking</span>
+            </div>
+            <div class="hero-stat-item">
+              <strong>35 Layar</strong>
+              <span>High-Fidelity UI</span>
+            </div>
+            <div class="hero-stat-item">
+              <strong>2 Peran</strong>
+              <span>Pembeli &amp; Penjual</span>
+            </div>
+          </div>
         </div>
 
-        <p class="hero-tag">Proyek UAS Perancangan UI/UX · TRPL Politeknik Negeri Madiun</p>
-        <h1 class="hero-wordmark">Umkatalog</h1>
-        <p class="hero-headline">Eksplorasi dan promosi <em>UMKM lokal</em> dalam satu katalog terpadu.</p>
-        <p class="hero-sub">
-          Studi kasus perancangan antarmuka platform katalog digital bagi pelaku UMKM (kuliner, minuman, kerajinan, jasa) dan pembeli menggunakan pendekatan <strong>Design Thinking</strong>.
-        </p>
-        <div class="btn-row">
-          <a class="btn-solid" href="#prototipe">Coba Prototipe Figma</a>
-          <a class="btn-outline" href="https://www.figma.com/proto/kakGqbkW3G0r4ywaJUZK4s/MMPL?node-id=174-125&t=kBC3IsO3zL7ZrPkE-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=174%3A125&show-proto-sidebar=1" target="_blank" rel="noopener noreferrer">Buka di Figma ↗</a>
-        </div>
-        <div class="hero-meta">
-          <span>Viola Puspa Kirana · 254311034</span>
-          <span>5 Fase Design Thinking</span>
-          <span>35 Layar (Pembeli &amp; Penjual)</span>
+        <!-- Kolom Kanan: Showcase Preview Aplikasi -->
+        <div class="hero-right">
+          <div class="hero-mockup-card">
+            <div class="hero-float-badge badge-top">
+              <span class="dot-green"></span>
+              <span>4 Kategori UMKM Lokal</span>
+            </div>
+            <div class="hero-phones-pair">
+              <img src="assets/Beranda-pembeli.png" alt="Pratinjau Beranda Pembeli Umkatalog" class="phone-shot-main">
+              <img src="assets/Beranda Penjual.png" alt="Pratinjau Beranda Penjual Umkatalog" class="phone-shot-secondary">
+            </div>
+            <div class="hero-float-badge badge-bottom">
+              <span>Viola Puspa Kirana · NIM 254311034</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -373,6 +404,13 @@
           </div>
 
           <div class="hairline-grid" style="margin-bottom: 40px;">
+            <!-- Filter Kategori Layar -->
+          <div class="gallery-filters" role="tablist" aria-label="Filter kategori layar">
+            <button type="button" class="filter-chip is-active" data-filter="all">Semua Layar (35)</button>
+            <button type="button" class="filter-chip" data-filter="auth">Onboarding &amp; Auth (6)</button>
+            <button type="button" class="filter-chip" data-filter="pembeli">Eksplorasi Pembeli (17)</button>
+            <button type="button" class="filter-chip" data-filter="penjual">Profil &amp; Kelola Usaha (12)</button>
+          </div>
             <!-- KELOMPOK 1: ONBOARDING & AUTENTIKASI (6 LAYAR) -->
             <article class="grid-cell">
               <div class="cell-top"><span>Screen 01</span><span class="cell-badge">Onboarding</span></div>
@@ -632,7 +670,7 @@
               <div class="cell-top"><span>Screen 29</span><span class="cell-badge">Kelola Usaha</span></div>
               <button class="cell-shot" type="button" data-lightbox="assets/Kelola-Usaha-notif-simpan.png" data-caption="29. Kelola Usaha (Notifikasi Simpan) — Umpan balik konfirmasi setelah perubahan data usaha disimpan.">
               <img src="assets/Kelola-Usaha-notif-simpan.png" alt="Kelola Usaha Notif Simpan">
-              </button>
+            </button>
               <h3 class="cell-title">29. Notifikasi Simpan Usaha</h3>
               <p class="cell-desc">Memberikan kepastian visual kepada penjual bahwa data telah tersimpan.</p>
             </article>
@@ -879,5 +917,24 @@
   </div>
 
   <script src="script.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const chips = document.querySelectorAll('.filter-chip');
+      const cards = document.querySelectorAll('.hairline-grid .grid-cell');
+      chips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          chips.forEach(c => c.classList.remove('is-active'));
+          chip.classList.add('is-active');
+          const filter = chip.dataset.filter;
+          cards.forEach((card, idx) => {
+            if (filter === 'all') card.style.display = '';
+            else if (filter === 'auth') card.style.display = idx < 6 ? '' : 'none';
+            else if (filter === 'pembeli') card.style.display = (idx >= 6 && idx < 23) ? '' : 'none';
+            else if (filter === 'penjual') card.style.display = idx >= 23 ? '' : 'none';
+          });
+        });
+      });
+    });
+  </script>
 </body>
 </html>
