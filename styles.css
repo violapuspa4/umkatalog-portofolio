@@ -141,7 +141,7 @@ body {
 
 /* HERO SPLIT 2 KOLOM */
 .hero-split-wrap {
-  padding: 124px 24px 72px;
+  padding: 136px 24px 72px;
 }
 
 .hero-split {
@@ -259,7 +259,7 @@ body {
   background: linear-gradient(145deg, var(--accent-soft), var(--bg-elevated));
   border: 1px solid var(--line);
   border-radius: 28px;
-  padding: 40px 24px;
+  padding: 64px 28px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -267,33 +267,36 @@ body {
 }
 
 .hero-phones-pair {
+  position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   gap: 16px;
 }
 
 .phone-shot-main {
-  width: 195px;
+  width: 190px;
   border-radius: 22px;
   border: 4px solid var(--bg-elevated);
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.14);
-  transform: translateY(-8px);
+  transform: translateY(-6px);
 }
 
 .phone-shot-secondary {
-  width: 175px;
+  width: 172px;
   border-radius: 22px;
   border: 4px solid var(--bg-elevated);
   box-shadow: 0 14px 32px rgba(0, 0, 0, 0.1);
-  transform: translateY(14px);
+  transform: translateY(10px);
 }
 
 .hero-float-badge {
   position: absolute;
+  z-index: 10;
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 8px 14px;
+  padding: 8px 15px;
   border-radius: 999px;
   background: var(--bg-elevated);
   border: 1px solid var(--line);
@@ -302,8 +305,8 @@ body {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
 
-.badge-top { top: 16px; left: 16px; }
-.badge-bottom { bottom: 16px; right: 16px; }
+.badge-top { top: 18px; left: 20px; }
+.badge-bottom { bottom: 18px; right: 20px; }
 
 .dot-green {
   width: 8px;
