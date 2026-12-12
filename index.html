@@ -878,7 +878,7 @@
 
       <div class="draw-rule"></div>
 
-      <!-- 06. TEST -->
+<!-- 06. TEST -->
       <section id="test">
         <div class="section-bar">
           <span class="section-bar-left"><span class="section-bar-num">06 /</span> Test</span>
@@ -888,62 +888,82 @@
           <div class="block-head">
             <h2 class="block-title">Pengujian kegunaan &amp; <em>iterasi.</em></h2>
             <p class="block-lead">
-              Prototipe diuji menggunakan skenario tugas langsung kepada perwakilan pembeli dan pelaku UMKM, diikuti pengukuran System Usability Scale (SUS) serta pencatatan umpan balik perbaikan.
+              Prototipe diuji secara langsung melalui pengujian kualitatif berbasis tugas (<em>task-based testing</em>) dan wawancara singkat untuk menggali kendala interaksi serta menyempurnakan alur peran Pembeli dan Penjual.
             </p>
           </div>
 
           <div class="metrics-grid">
             <div class="metric-cell">
-              <div class="metric-val">5</div>
-              <div class="metric-lbl">Partisipan Pengujian (Pembeli &amp; UMKM)</div>
+              <div class="metric-val">Kualitatif</div>
+              <div class="metric-lbl">Metode Pengujian (Moderated)</div>
             </div>
             <div class="metric-cell">
-              <div class="metric-val">6</div>
-              <div class="metric-lbl">Skenario Tugas Utama</div>
+              <div class="metric-val">1 Orang</div>
+              <div class="metric-lbl">Responden (Lathifah Widya Z)</div>
             </div>
             <div class="metric-cell">
-              <div class="metric-val">96%</div>
-              <div class="metric-lbl">Tingkat Keberhasilan Tugas</div>
+              <div class="metric-val">Task + Interview</div>
+              <div class="metric-lbl">Teknik Pengujian &amp; Wawancara Singkat</div>
             </div>
             <div class="metric-cell">
-              <div class="metric-val">82.5</div>
-              <div class="metric-lbl">Skor Rata-Rata SUS (Grade A / Excellent)</div>
+              <div class="metric-val">48 Layar</div>
+              <div class="metric-lbl">Prototipe Final Pasca-Iterasi</div>
             </div>
           </div>
+
+          <div class="phase-grid" style="margin-bottom: 24px;">
+            <article class="phase-card">
+              <div class="phase-card-tag">Profil &amp; Skenario Pengujian</div>
+              <h3>Pelaksanaan Task-Based Testing</h3>
+              <ul>
+                <li><strong>Partisipan:</strong> Responden 01 (Lathifah Widya Z, Mahasiswi, 19 Tahun).</li>
+                <li><strong>Alur yang Diuji:</strong> Eksplorasi katalog Pembeli (cari produk, cek detail usaha, simpan favorit) serta alur Penjual (tambah data produk, tinjau detail produk, dan edit profil/usaha).</li>
+                <li><strong>Pencatatan Hasil:</strong> Observasi langsung saat responden menjalankan prototipe di perangkat mobile, dilanjutkan wawancara singkat terkait kebingungan dan saran perbaikan.</li>
+              </ul>
+            </article>
+            <article class="phase-card">
+              <div class="phase-card-tag">Temuan Utama</div>
+              <h3>Ketidaksesuaian Tombol pada POV Penjual</h3>
+              <p>
+                Saat responden menjalankan tugas sebagai <strong>Penjual</strong> yang baru saja menambahkan produk lalu membuka halaman detail produknya, masih muncul tombol <em>"Hubungi Penjual"</em> di bagian bawah layar. Responden menilai tombol tersebut tidak relevan untuk sudut pandang pemilik usaha dan menyarankan area bawah dibiarkan bersih dengan tombol <em>back</em> yang jelas.
+              </p>
+            </article>
+          </div>
+
+          <figure class="logo-specimen" style="margin-bottom: 24px;">
+            <button type="button" data-lightbox="assets/testing-zara.jpeg" data-caption="Dokumentasi Qualitative Usability Testing — Responden 01 (Inisial L.W.Z.) menguji langsung prototipe interaktif Umkatalog di perangkat mobile.">
+              <img src="assets/testing-zara.jpeg" alt="Dokumentasi Usability Testing Umkatalog bersama Responden 01" style="max-height: 480px; width: auto; margin: 0 auto; border-radius: 12px; object-fit: contain;">
+            </button>
+            <figcaption>6.1 Dokumentasi Pengujian — Sesi <em>task-based testing</em> dan wawancara singkat langsung bersama Responden 01 (Klik gambar untuk memperbesar)</figcaption>
+          </figure>
 
           <div class="revision-table-wrap">
             <table class="revision-table">
               <thead>
                 <tr>
-                  <th>Skenario / Temuan Pengujian</th>
-                  <th>Umpan Balik Pengguna</th>
-                  <th>Perbaikan Desain</th>
+                  <th>Skenario / Bagian yang Diuji</th>
+                  <th>Temuan &amp; Umpan Balik Responden</th>
+                  <th>Perbaikan Desain yang Diterapkan</th>
                   <th>Status</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>Task 1:</strong> Registrasi &amp; Pemilihan Peran</td>
-                  <td>Pengguna langsung memahami perbedaan tombol Daftar Pembeli dan Daftar Penjual.</td>
-                  <td>Mempertahankan pemisahan alur peran sejak layar pendaftaran.</td>
+                  <td><strong>POV Penjual:</strong> Detail Produk setelah Tambah Data</td>
+                  <td>Muncul tombol <em>"Hubungi Penjual"</em> di bagian bawah padahal sedang login sebagai Penjual.</td>
+                  <td>Menghapus tombol <em>"Hubungi Penjual"</em> pada <code>Detail produk penjual.png</code>, membiarkan area bawah bersih, dan memastikan tombol <em>back</em> berfungsi jelas.</td>
                   <td><span class="status-pill">Selesai</span></td>
                 </tr>
                 <tr>
-                  <td><strong>Task 2:</strong> Cek Status Buka Usaha</td>
-                  <td>Pembeli membutuhkan indikator jelas apakah toko sedang buka sebelum melihat detail produk.</td>
-                  <td>Menambahkan layar &amp; indikator status <strong>Open</strong> yang kontras di halaman usaha.</td>
+                  <td><strong>Edit Profil &amp; Konten:</strong> Konfirmasi Penyimpanan</td>
+                  <td>Pengguna membutuhkan umpan balik visual yang konsisten saat menyimpan perubahan profil maupun konten produk.</td>
+                  <td>Menambahkan layar konfirmasi simpan (<code>Edit Profil pembeli simpan</code>, <code>Edit Profil penjual simpan</code>, dan <code>Konten pop up simpan</code>) serta state awal/kosong.</td>
                   <td><span class="status-pill">Selesai</span></td>
                 </tr>
                 <tr>
-                  <td><strong>Task 3:</strong> Simpan &amp; Hapus Favorit</td>
-                  <td>Pengguna ingin memastikan item benar-benar tersimpan atau terhapus dari daftar favorit.</td>
-                  <td>Menyediakan transisi visual state <code>tambah-fave</code> dan <code>unfave</code> secara instan.</td>
-                  <td><span class="status-pill">Selesai</span></td>
-                </tr>
-                <tr>
-                  <td><strong>Task 4:</strong> Kelola Usaha &amp; Tambah Produk</td>
-                  <td>Pelaku UMKM membutuhkan kepastian bahwa perubahan data toko dan produk baru sudah berhasil tayang.</td>
-                  <td>Menambahkan layar konfirmasi <em>Notifikasi Simpan</em> dan <em>Berhasil Ditampilkan</em>.</td>
+                  <td><strong>POV Pembeli:</strong> Eksplorasi Katalog &amp; Favorit</td>
+                  <td>Alur pencarian, pengecekan status <em>Open</em>, dan simpan favorit mudah dipahami tanpa hambatan berarti.</td>
+                  <td>Mempertahankan struktur navigasi 4 kategori, indikator <strong>Open</strong>, serta transisi visual <code>tambah-fave</code> dan <code>unfave</code>.</td>
                   <td><span class="status-pill">Selesai</span></td>
                 </tr>
               </tbody>
