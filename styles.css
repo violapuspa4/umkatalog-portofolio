@@ -892,3 +892,28 @@ section {
 .brand-mark:hover .umkatalog-logo-nav {
   animation-duration: 3s;
 }
+
+
+/* ===== BACKGROUND MOTIF KHUSUS: MODE TERANG VS MODE GELAP ===== */
+
+/* 1. Mode Gelap: Pola titik konstelasi + kilau emas & ambient glow */
+body {
+  background-color: #111F18;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ccircle cx='16' cy='16' r='1.3' fill='%237FB594' fill-opacity='0.15'/%3E%3Ccircle cx='48' cy='48' r='1.3' fill='%237FB594' fill-opacity='0.15'/%3E%3Cpath d='M48 12 L49.5 15.5 L53 17 L49.5 18.5 L48 22 L46.5 18.5 L43 17 L46.5 15.5 Z' fill='%23F4A62A' fill-opacity='0.13'/%3E%3Cpath d='M16 44 L17 46.5 L19.5 47.5 L17 48.5 L16 51 L15 48.5 L12.5 47.5 L15 46.5 Z' fill='%23D97A3F' fill-opacity='0.12'/%3E%3C/svg%3E"),
+    radial-gradient(circle at 85% 12%, rgba(217, 122, 63, 0.14), transparent 42%),
+    radial-gradient(circle at 12% 75%, rgba(58, 132, 82, 0.16), transparent 45%);
+  background-repeat: repeat, no-repeat, no-repeat;
+  background-attachment: scroll, fixed, fixed;
+}
+
+/* 2. Mode Terang: Pola mini logo bunga Umkatalog tipis + nuansa pastel lembut */
+[data-theme="light"] body {
+  background-color: #F8F5EE;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg transform='translate(45,45) scale(0.34)' fill-opacity='0.09'%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%232A6142' transform='rotate(0)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%23D97A3F' transform='rotate(51.4)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%235B9A72' transform='rotate(102.8)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%23F4A62A' transform='rotate(154.3)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%232A6142' transform='rotate(205.7)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%23D97A3F' transform='rotate(257.1)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%235B9A72' transform='rotate(308.6)'/%3E%3Ccircle r='6' fill='%232A6142'/%3E%3C/g%3E%3Cg transform='translate(135,135) rotate(25) scale(0.28)' fill-opacity='0.075'%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%23D97A3F' transform='rotate(0)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%235B9A72' transform='rotate(51.4)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%23F4A62A' transform='rotate(102.8)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%232A6142' transform='rotate(154.3)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%23D97A3F' transform='rotate(205.7)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%235B9A72' transform='rotate(257.1)'/%3E%3Cpath d='M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z' fill='%23F4A62A' transform='rotate(308.6)'/%3E%3Ccircle r='6' fill='%23D97A3F'/%3E%3C/g%3E%3C/svg%3E"),
+    radial-gradient(circle at 14% 12%, rgba(216, 238, 222, 0.65), transparent 45%),
+    radial-gradient(circle at 86% 24%, rgba(255, 239, 214, 0.65), transparent 45%);
+  background-repeat: repeat, no-repeat, no-repeat;
+  background-attachment: scroll, fixed, fixed;
+}
