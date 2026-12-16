@@ -104,21 +104,73 @@
         </div>
 
         <div class="hero-right">
-          <div class="hero-mockup-card">
-            <div class="hero-float-badge badge-top">
+          <div class="hero-art-stage" aria-label="Ornamen identitas visual Umkatalog">
+            <!-- Semburat warna latar lembut -->
+            <div class="art-aura art-aura-1" aria-hidden="true"></div>
+            <div class="art-aura art-aura-2" aria-hidden="true"></div>
+
+            <!-- Kilau bintang kecil -->
+            <span class="art-sparkle art-sparkle-1" aria-hidden="true">✦</span>
+            <span class="art-sparkle art-sparkle-2" aria-hidden="true">✦</span>
+            <span class="art-sparkle art-sparkle-3" aria-hidden="true">✧</span>
+
+            <!-- Kartu Melayang 1: Palet Warna -->
+            <div class="art-float-card art-card-palette">
+              <span class="art-mini-label">Palet Tropis</span>
+              <div class="art-swatches">
+                <span class="swatch-dot" style="background:#234F37;" title="Hijau Hutan"></span>
+                <span class="swatch-dot" style="background:#D97A3F;" title="Oranye Terakota"></span>
+                <span class="swatch-dot" style="background:#F4A62A;" title="Kuning Hangat"></span>
+                <span class="swatch-dot swatch-cream" style="background:#F8F5EE;" title="Krem Hangat"></span>
+              </div>
+            </div>
+
+            <!-- Kartu Melayang 2: Identitas -->
+            <div class="art-float-card art-card-author">
               <span class="dot-green"></span>
-              <span>4 Kategori UMKM Lokal</span>
+              <span>Viola · 254311034</span>
             </div>
-            <div class="hero-phones-pair">
-              <img src="assets/Beranda-pembeli.png" alt="Pratinjau Beranda Pembeli Umkatalog" class="phone-shot-main">
-              <img src="assets/Beranda Penjual.png" alt="Pratinjau Beranda Penjual Umkatalog" class="phone-shot-secondary">
+
+            <!-- Emblem Utama Tengah: Teks Melingkar + Bunga Umkatalog -->
+            <div class="art-emblem">
+              <svg class="art-ring-spin" viewBox="0 0 240 240" aria-hidden="true">
+                <defs>
+                  <path id="umkatalogCirclePath" d="M 120, 120 m -94, 0 a 94,94 0 1,1 188,0 a 94,94 0 1,1 -188,0" />
+                </defs>
+                <circle cx="120" cy="120" r="74" fill="none" stroke="var(--line)" stroke-width="1.2" stroke-dasharray="4 6" />
+                <text class="art-ring-text">
+                  <textPath href="#umkatalogCirclePath" startOffset="0%">
+                    UMKATALOG • KATALOG UMKM LOKAL • DESIGN THINKING •
+                  </textPath>
+                </text>
+              </svg>
+
+              <div class="art-emblem-core">
+                <svg class="art-flower-spin" viewBox="0 0 100 100" width="76" height="76" aria-hidden="true">
+                  <g transform="translate(50,50)">
+                    <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#234F37" transform="rotate(0)"/>
+                    <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#D97A3F" transform="rotate(51.4)"/>
+                    <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#3A8452" transform="rotate(102.8)"/>
+                    <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#F4A62A" transform="rotate(154.3)"/>
+                    <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#234F37" transform="rotate(205.7)"/>
+                    <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#D97A3F" transform="rotate(257.1)"/>
+                    <path d="M0,-10 C-11,-24 -11,-38 0,-46 C11,-38 11,-24 0,-10 Z" fill="#3A8452" transform="rotate(308.6)"/>
+                    <circle r="14" fill="var(--bg-elevated)"/>
+                    <circle r="6" fill="var(--accent)"/>
+                  </g>
+                </svg>
+              </div>
             </div>
-            <div class="hero-float-badge badge-bottom">
-              <span>Viola Puspa Kirana · NIM 254311034</span>
+
+            <!-- Kartu Melayang 3: 4 Kategori UMKM -->
+            <div class="art-float-card art-card-dock">
+              <span class="dock-item"><i style="background:#2A6142;"></i>Makanan</span>
+              <span class="dock-item"><i style="background:#D97A3F;"></i>Minuman</span>
+              <span class="dock-item"><i style="background:#F4A62A;"></i>Kerajinan</span>
+              <span class="dock-item"><i style="background:#3A8452;"></i>Jasa</span>
             </div>
           </div>
         </div>
-      </div>
     </section>
 
     <div class="rail">

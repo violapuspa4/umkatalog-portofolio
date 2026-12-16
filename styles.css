@@ -917,3 +917,257 @@ body {
   background-repeat: repeat, no-repeat, no-repeat;
   background-attachment: scroll, fixed, fixed;
 }
+
+/* ===== HIASAN ORNAMEN HERO KANAN ===== */
+.hero-art-stage {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  min-height: 420px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.art-aura {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(44px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.art-aura-1 {
+  width: 240px;
+  height: 240px;
+  background: rgba(58, 132, 82, 0.22);
+  top: 14%;
+  left: 10%;
+}
+
+.art-aura-2 {
+  width: 210px;
+  height: 210px;
+  background: rgba(217, 122, 63, 0.2);
+  bottom: 12%;
+  right: 10%;
+}
+
+/* Emblem Tengah */
+.art-emblem {
+  position: relative;
+  width: 268px;
+  height: 268px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.art-ring-spin {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  animation: logo-spin 26s linear infinite;
+}
+
+.art-ring-text {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3.7px;
+  fill: var(--accent);
+}
+
+.art-emblem-core {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 18px 42px rgba(35, 79, 55, 0.14);
+}
+
+.art-flower-spin {
+  animation: art-spin-reverse 18s linear infinite;
+  transform-origin: center;
+}
+
+@keyframes art-spin-reverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+/* Kilau Bintang */
+.art-sparkle {
+  position: absolute;
+  color: #D97A3F;
+  z-index: 2;
+  pointer-events: none;
+  animation: art-twinkle 3.2s ease-in-out infinite;
+}
+
+.art-sparkle-1 { top: 24%; right: 16%; font-size: 18px; }
+.art-sparkle-2 { bottom: 26%; left: 10%; font-size: 14px; color: #F4A62A; animation-delay: 1s; }
+.art-sparkle-3 { top: 62%; right: 10%; font-size: 13px; color: var(--accent); animation-delay: 1.8s; }
+
+@keyframes art-twinkle {
+  0%, 100% { opacity: 0.35; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+/* Kartu & Pill Melayang */
+.art-float-card {
+  position: absolute;
+  z-index: 3;
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.art-card-palette {
+  top: 16px;
+  left: 6px;
+  padding: 10px 16px;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  animation: art-float 5.5s ease-in-out infinite;
+}
+
+.art-mini-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.art-swatches {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.swatch-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-block;
+  border: 2px solid var(--bg-elevated);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.swatch-cream {
+  border-color: var(--line);
+}
+
+.art-card-author {
+  top: 26px;
+  right: 6px;
+  padding: 9px 15px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  animation: art-float 6.2s ease-in-out infinite 0.8s;
+}
+
+.art-card-dock {
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  white-space: nowrap;
+  animation: art-float-center 6s ease-in-out infinite 0.4s;
+}
+
+.dock-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.dock-item i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+@keyframes art-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes art-float-center {
+  0%, 100% { transform: translate(-50%, 0); }
+  50% { transform: translate(-50%, -6px); }
+}
+
+/* Responsif Layar HP */
+@media (max-width: 640px) {
+  .hero-art-stage {
+    min-height: 340px;
+  }
+
+  .art-emblem {
+    width: 210px;
+    height: 210px;
+  }
+
+  .art-emblem-core {
+    width: 102px;
+    height: 102px;
+  }
+
+  .art-flower-spin {
+    width: 62px;
+    height: 62px;
+  }
+
+  .art-card-palette {
+    top: 4px;
+    left: 0;
+    padding: 8px 12px;
+  }
+
+  .swatch-dot {
+    width: 14px;
+    height: 14px;
+  }
+
+  .art-card-author {
+    top: 10px;
+    right: 0;
+    padding: 7px 11px;
+    font-size: 11px;
+  }
+
+  .art-card-dock {
+    bottom: 6px;
+    padding: 8px 12px;
+    gap: 9px;
+  }
+
+  .dock-item {
+    font-size: 10.5px;
+    gap: 4px;
+  }
+}
